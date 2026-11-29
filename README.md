@@ -28,10 +28,14 @@
 
 # Torque OBD-II pour Home Assistant
 
-[![Release](https://img.shields.io/github/v/release/Marlboro62/Home-Assistant-Torque-OBDII-2027?include_prereleases&label=version)](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/releases)
-[![HACS](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
-[![Validate](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/actions/workflows/validate.yml/badge.svg)](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/actions/workflows/validate.yml)
-[![License: MIT](https://img.shields.io/github/license/Marlboro62/Home-Assistant-Torque-OBDII-2027)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Marlboro62/Home-Assistant-Torque-OBDII-2027)](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/releases)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
+[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Licence](https://img.shields.io/github/license/Marlboro62/Home-Assistant-Torque-OBDII-2027)](LICENSE)
+[![Home Assistant 2024.8+](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-41BDF5.svg)](https://www.home-assistant.io/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Marlboro62/Home-Assistant-Torque-OBDII-2027/validate.yml?branch=main&label=CI)](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/actions/workflows/validate.yml)
+[![Activité des commits](https://img.shields.io/github/commit-activity/y/Marlboro62/Home-Assistant-Torque-OBDII-2027)](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/commits/main)
 
 Intégration personnalisée qui reçoit les données OBD-II envoyées par l'application Android
 [Torque Pro](https://torque-bhp.com/) et les transforme en capteurs Home Assistant
