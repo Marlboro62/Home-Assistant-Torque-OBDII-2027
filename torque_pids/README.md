@@ -11,6 +11,7 @@ PID OBD standard), avec pour chaque dossier le fichier de définitions Home Assi
 | [`nissan`](nissan) | Nissan |
 | [`lada`](lada) | Lada |
 | [`autre`](autre) | Alpine, Mercedes Citan (Daimler), Renault Samsung |
+| [`psa`](psa) | Peugeot / Citroën (PSA) |
 
 > ℹ️ **Source : base de diagnostic Renault DDT2000 datée de février 2021.**
 > Les modèles sortis **après 2021** (ex. Dacia Jogger, nouveau Duster, Renault Austral,
@@ -20,6 +21,8 @@ PID OBD standard), avec pour chaque dossier le fichier de définitions Home Assi
 > ⚠️ Formules extraites des fichiers officiels des calculateurs, **non testées sur chaque
 > véhicule**. Toujours comparer les premières valeurs (régime, température…) avec le
 > tableau de bord.
+> Le dossier `psa` (Peugeot/Citroën EDC17) suit le même principe mais ses formules
+> proviennent des DID UDS observés sur DV6 — voir son README.
 
 ## Principe
 

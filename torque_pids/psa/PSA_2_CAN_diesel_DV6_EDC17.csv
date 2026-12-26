@@ -1,0 +1,11 @@
+Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,Header
+PSA Pression rail mesuree,Rail,22D446,(A*256+B)/10,0,2000,bar,6A8
+PSA Pression turbo mesuree,Boost,22D4D9,A*256+B,0,3500,mbar,6A8
+PSA Pression turbo consigne,BoostTgt,22D556,A*256+B,0,3500,mbar,6A8
+PSA Debit air mesure,AirFlow,22D489,(A*256+B)/10,0,800,kg/h,6A8
+PSA Debit air consigne,AirFlowTgt,22D48E,(A*256+B)/10,0,800,kg/h,6A8
+PSA Position turbo,BoostPos,22D4EA,(A*256+B)/100,0,100,%,6A8
+PSA Consigne position turbo,BoostPosTgt,22D47B,(A*256+B)/100,0,100,%,6A8
+PSA Temp echappement avant cat,TCatUp,22D52E,((A*256+B)-2731)/10,-40,1000,°C,6A8
+PSA Temp echappement apres cat,TCatDown,22D555,((A*256+B)-2731)/10,-40,1000,°C,6A8
+PSA Pression huile,OilPress,22D429,(A*256+B)/1000,0,10,bar,6A8
