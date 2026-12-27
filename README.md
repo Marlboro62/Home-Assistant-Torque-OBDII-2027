@@ -2,6 +2,32 @@
   ☕ <strong>Si cette carte vous est utile, vous pouvez soutenir le projet :</strong>
 </p>
 
+> [!IMPORTANT]
+> ## 📦 Dépôt archivé — Torque Pro n'est plus disponible
+>
+> Ce dépôt est placé en **archive** et ne recevra plus de mises à jour.
+>
+> **Pourquoi ?** Torque Pro (l'application Android dont cette intégration dépend
+> entièrement) a été **retiré du Google Play Store** fin décembre 2026. Pire :
+> les installations existantes **ne fonctionnent plus sans vérification de licence** —
+> l'application tente un contrôle auprès de Google Play au lancement, échoue
+> (l'app n'existe plus dans le store), redirige vers le Play Store et se ferme.
+> Sans application Torque fonctionnelle sur le téléphone, cette intégration
+> Home Assistant n'a plus de source de données : elle ne peut donc plus évoluer.
+>
+> **Si Torque Pro est déjà installé sur votre téléphone**, il peut encore
+> fonctionner hors ligne : lancez-le en **mode avion** (Wi-Fi et données mobiles
+> coupés) pour contourner la vérification de licence au démarrage, puis vous
+> pouvez réactiver la connexion une fois l'application ouverte. Pensez aussi à
+> **sauvegarder votre APK** (extraction via ADB) et vos PID personnalisés :
+> sans cela, impossible de réinstaller l'application sur un autre téléphone.
+>
+> Le code reste consultable tel quel pour référence, et les installations
+> existantes continuent de fonctionner tant que Torque Pro tourne sur le
+> téléphone. Merci à toutes les personnes qui ont utilisé et soutenu le projet.
+>
+> — Marlboro62, décembre 2026
+
 <div style="white-space: nowrap; line-height: 0;">
   <a
     href="https://www.buymeacoffee.com/Marlboro62"
