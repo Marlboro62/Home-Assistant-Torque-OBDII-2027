@@ -1,5 +1,0 @@
-A EFFACER / MASQUER dans Home Assistant sur PSA DV6 EDC17 :
-- k5c (015C huile Mode 01) : le calculateur repond 415C00 -> -40 degC en permanence.
-  Utiliser a la place le PID personnalise 22D47D (voir PSA_1_CAN_commun_EDC17.csv).
-- k42 (0142 tension Mode 01) : meme piege, repond 414200 -> 0 V.
-  Utiliser 22D422 a la place.
