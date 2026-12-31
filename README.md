@@ -55,7 +55,6 @@
 # Torque OBD-II pour Home Assistant
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/Home-Assistant-Torque-OBDII-2027)](https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/Home-Assistant-Torque-OBDII-2027)](LICENSE)
 [![Home Assistant 2024.8+](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -83,15 +82,13 @@ Intégration personnalisée qui reçoit les données OBD-II envoyées par l'appl
 
 ## Installation
 
-### HACS (recommandé)
+### Marketplace (recommandé)
 
-[![Ouvrir dans HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Marlboro62&repository=Home-Assistant-Torque-OBDII-2027&category=integration)
+[![Ouvrir dans Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Marlboro62&repository=Home-Assistant-Torque-OBDII-2027&category=integration)
 
-Ou manuellement :
-1. HACS → ⋮ → **Dépôts personnalisés**
-2. URL : `https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027` — catégorie **Intégration**
-3. Installer **Torque OBD-II**, puis redémarrer Home Assistant
-4. Pour les pré-versions (`…b0`) : activer l'interrupteur *Pre-release* du dépôt dans HACS
+1. Ouvrir **Paramètres → Marketplace** (appelé HACS avant la version 2026.11) et chercher **Torque OBD-II**, ou utiliser le bouton ci-dessus
+2. L'installer, puis redémarrer Home Assistant
+3. Pour les pré-versions (`…b0`) : activer l'interrupteur *Pre-release* du dépôt dans le Marketplace
 
 ### Manuelle
 Copier `custom_components/torque_obd` dans `/config/custom_components/`, puis redémarrer.
@@ -269,8 +266,8 @@ ready-made Torque PID files per manufacturer — Renault, Dacia, Nissan, Lada, o
 "Torque connected" binary sensor, diagnostics, custom definitions in
 `/config/torque_sensor_definitions.yaml`.
 
-**Install**: HACS → Custom repositories → `https://github.com/Marlboro62/Home-Assistant-Torque-OBDII-2027`
-(category *Integration*), install, restart. Enable beta versions for pre-releases.
+**Install**: **Marketplace** (called HACS before Home Assistant 2026.11) → search for **Torque OBD-II**,
+install, restart. Enable beta versions for pre-releases.
 
 **Setup**: add the *Torque OBD-II* integration, use the exact Torque profile name as vehicle
 name. At the end of the setup, Home Assistant shows the address to enter in Torque Pro
@@ -301,7 +298,7 @@ MIT — voir [`LICENSE`](LICENSE) (licence du projet d'origine conservée, © JO
 ## Nom du projet et forks
 
 **Torque OBD-II 2027** est maintenu par [Marlboro62](https://github.com/Marlboro62) dans ce dépôt,
-qui est la seule source officielle de l'intégration (releases, HACS, support).
+qui est la seule source officielle de l'intégration (releases, Marketplace, support).
 
 La licence MIT autorise à copier, modifier et redistribuer le code. Si vous publiez une version modifiée :
 
