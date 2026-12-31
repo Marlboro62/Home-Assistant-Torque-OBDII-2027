@@ -120,28 +120,28 @@ async def test_noms_appris_sans_rechargement(hass: HomeAssistant) -> None:
 async def test_import_export_suppression(hass: HomeAssistant, hass_client_no_auth) -> None:
     with open(hass.config.path("torque_sensor_definitions.yaml"), "w", encoding="utf-8") as file:
         file.write(
-            "k222001:\n  name: Laguna - Eau\n  unit: °C\n  max: 130\n"
-            "k2101_slktemp33:\n  name: SLK - Huile\n"
+            "k222001:\n  name: Clio - Eau\n  unit: °C\n  max: 130\n"
+            "k2101_huiletemp33:\n  name: Kangoo - Huile\n"
         )
     entry = await _setup(hass)
     await _send(hass_client_no_auth, **{PID: "85"})
     await hass.async_block_till_done()
 
-    # Import : seulement les PID reçus de ce véhicule (pas le PID de la SLK)
+    # Import : seulement les PID reçus de ce véhicule (pas le PID de la Kangoo)
     result = await hass.config_entries.options.async_init(entry.entry_id)
     result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "import_yaml"})
     assert result["description_placeholders"]["count"] == "2"
     result = await hass.config_entries.options.async_configure(result["flow_id"], {"only_received": True, "overwrite": False})
     assert result["type"] is FlowResultType.CREATE_ENTRY
     await hass.async_block_till_done()
-    assert entry.options[CONF_SENSOR_DEFINITIONS] == {PID: {"name": "Laguna - Eau", "unit": "°C", "max": 130}}
+    assert entry.options[CONF_SENSOR_DEFINITIONS] == {PID: {"name": "Clio - Eau", "unit": "°C", "max": 130}}
 
     # Export
     result = await hass.config_entries.options.async_init(entry.entry_id)
     result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "export_yaml"})
     assert result["type"] is FlowResultType.ABORT and result["reason"] == "exported"
     with open(hass.config.path("torque_sensor_definitions_renault.yaml"), encoding="utf-8") as file:
-        assert "Laguna - Eau" in file.read()
+        assert "Clio - Eau" in file.read()
 
     # Suppression : le capteur reprend la définition commune (YAML)
     result = await hass.config_entries.options.async_init(entry.entry_id)
@@ -150,7 +150,7 @@ async def test_import_export_suppression(hass: HomeAssistant, hass_client_no_aut
     assert result["type"] is FlowResultType.CREATE_ENTRY
     await hass.async_block_till_done()
     assert entry.options[CONF_SENSOR_DEFINITIONS] == {}
-    assert hass.states.get(_entity_id(hass, entry)).attributes["friendly_name"] == "Renault Laguna - Eau"
+    assert hass.states.get(_entity_id(hass, entry)).attributes["friendly_name"] == "Renault Clio - Eau"
 
 
 async def test_profils_inchanges(hass: HomeAssistant) -> None:
